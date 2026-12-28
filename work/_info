@@ -1,0 +1,168 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Kshitiz/Desktop/APB UART
+vapb_uart_top
+Z1 !s110 1798456303
+!i10b 1
+!s100 EMOU4I4AGi^PYKQiY^TW41
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I2JH?XF8M>FZZ4X:XHkPWh0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1795877808
+8abp_uart_top.v
+Fabp_uart_top.v
+!i122 7
+L0 3 213
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1798456303.000000
+Z6 !s107 abp_uart_top.v|uart_rx.v|uart_tx.v|sync_fifo.v|uart_baud_gen.v|
+Z7 !s90 -reportprogress|300|uart_baud_gen.v|sync_fifo.v|uart_tx.v|uart_rx.v|abp_uart_top.v|
+!i113 1
+Z8 tCvgOpt 0
+vsync_fifo
+R1
+!i10b 1
+!s100 Kh3a3S1JfCoUV[PFVW<6z1
+R2
+Ii[aC`o^o:=UGoH;eB0JUo3
+R3
+R0
+w1795875664
+8sync_fifo.v
+Fsync_fifo.v
+!i122 7
+L0 3 61
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vtb_apb_uart_sv
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1798456304
+!i10b 1
+!s100 iKI6MWoXb;Fdz5C:L59f61
+R2
+IzHMzjN0AFaUR6ShcDSkCK3
+R3
+S1
+R0
+w1798455179
+8tb_apb_uart_sv.sv
+Ftb_apb_uart_sv.sv
+!i122 8
+L0 3 407
+R4
+r1
+!s85 0
+31
+!s108 1798456304.000000
+!s107 tb_apb_uart_sv.sv|
+!s90 -reportprogress|300|-sv|tb_apb_uart_sv.sv|
+!i113 1
+o-sv
+R8
+vtb_baud_fifo
+!s110 1798456111
+!i10b 1
+!s100 WS^T1JhZf3a7X4A83DNn83
+R2
+ILz=iSI;7bh5dURRKbXF`T3
+R3
+R0
+w1795876520
+8tb_baud_fifo.v
+Ftb_baud_fifo.v
+!i122 6
+L0 3 108
+R4
+r1
+!s85 0
+31
+!s108 1798456110.000000
+!s107 tb_baud_fifo.v|
+!s90 -reportprogress|300|tb_baud_fifo.v|
+!i113 1
+R8
+vuart_baud_gen
+R1
+!i10b 1
+!s100 4GiR762c7nMC>V7eB^g5G3
+R2
+ITIHLn5TUjCYz_J[`27lz53
+R3
+R0
+w1795876524
+8uart_baud_gen.v
+Fuart_baud_gen.v
+!i122 7
+L0 3 44
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vuart_rx
+R1
+!i10b 1
+!s100 TGl4l=h4fZZ0hm3CFDiKb0
+R2
+Ib_2K[e:<9`8T_DV?MaRAF0
+R3
+R0
+w1795877637
+8uart_rx.v
+Fuart_rx.v
+!i122 7
+L0 3 157
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vuart_tx
+R1
+!i10b 1
+!s100 nnY=A3b6L1=h6^Tz060Ro1
+R2
+I^6B<Of`;_3EL5D4R7@KbC0
+R3
+R0
+w1795877661
+8uart_tx.v
+Fuart_tx.v
+!i122 7
+L0 3 122
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
